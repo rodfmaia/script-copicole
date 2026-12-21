@@ -1,0 +1,20 @@
+﻿COPICOLE - programas e ferramentas usados
+
+Linguagem: Python
+
+Bibliotecas instaladas com pip:
+- pystray: ícone na bandeja do Windows
+- Pillow: desenha o ícone da bandeja
+- watchdog: monitora as pastas
+
+Bibliotecas que já vêm com o Python:
+- tkinter e ttk: janela do programa
+- shutil e os: copiar e mover arquivos
+- ctypes e wintypes: funções do Windows e impedir duas instâncias
+- winreg: iniciar com o Windows
+- json: salvar as regras
+- threading e queue: monitorar sem travar a janela
+- pathlib, dataclasses, datetime, re, uuid, io, typing, errno, stat, subprocess, sys
+
+Para instalar num PC novo:
+pip install pystray Pillow watchdog

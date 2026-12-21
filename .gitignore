@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ambiente e IDE
+.idea/
+.venv/
+venv/
+
+# Gerados pelo PyInstaller (o .exe vai nas Releases do GitHub)
+dist/
+build/
+*.spec
+
+# Pastas e anotações de teste locais
+teste pasta */
+Pasta */
+Possiveis melhorias.txt
+*.log
